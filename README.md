@@ -1,7 +1,7 @@
 # javascript-6
 ## what i learnt
 
-##What I built
+## What I built
 
 Top Picks: A page listing my top foods from an array of objects. Foods rated 9 or more are highlighted, hovering shows the rating, and the console counts the favourites.
 
