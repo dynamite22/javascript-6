@@ -41,8 +41,11 @@ Live List: A copy of Top Picks that is interactive. I can add a random food, cli
 
 ## where i found help
 explanation on dom and different properties - https://youtu.be/wKBu_dEaF9E?si=lP5zYw8zGLf0d2sp
+
 explanation on functions - https://youtu.be/xUI5Tsl2JpY?si=3UUreufYdhjBB05F, https://www.w3schools.com/js/js_function_call.asp
+
 explanation on how to build a pop up - https://youtu.be/r_PL0K2fGkY?si=NC28PekO9AtzKRsR
+
 for the event listerners - https://youtu.be/i_8NQuEAOmg?si=5MlEQH4YHTgC6yWE, https://www.w3schools.com/js/js_htmldom_eventlistener.asp
 
 ## what was the hardest part 
