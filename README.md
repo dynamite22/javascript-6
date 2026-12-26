@@ -7,16 +7,27 @@ it also  describe how a document looks in a visual way too
 (document.)- it is used to access a load of different properties to load, some of the properties include
 
 querySelector- finds one element. 
+
 querySelectorAll- finds all that match.
+
 textContent - changes text, also it forces everything in a code line to be visible even if some where set not to be visible in the html file
+
 innertext - edit text, does not make everything visible if it is not in the html file
+
 style - changes how something looks.
+
 createElement - makes a new element 
+
 append - puts the new element on the page.
+
 forEach - runs the same code for each item in an array. can't be used on an html collection but can be used on node collection.
+
 A function does nothing until it is called.
+
 classList - adds, removes or toggles a class.
+
 addEventListener - runs code when something happens, such as a click.
+
 With one listener on a list, e.target tells me which item was clicked.
 
 dom sees html as the root node,
